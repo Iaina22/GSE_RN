@@ -1,10 +1,16 @@
-import React from "react";
-import { View, Text } from "react-native";
+// app/Login.tsx
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
 
-export default function Login() { 
+export default function Login() {
   return (
-    <View>
-      <Text>Login</Text>
+    <View style={styles.container}>
+      <Text style={styles.title}>Page Login</Text>
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: { flex: 1, justifyContent: 'center', alignItems: 'center' },
+  title: { fontSize: 24, fontWeight: 'bold' },
+});
